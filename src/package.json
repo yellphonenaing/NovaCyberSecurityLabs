@@ -1,0 +1,9 @@
+{
+  "name": "novashop-security-lab",
+  "version": "1.0.0",
+  "description": "NovaShop Web Application Security Testing & Vulnerability Lab",
+  "scripts": {
+    "dev": "php -S localhost:8001 -t public",
+    "db:reset": "php reset_db.php"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "novashop-website",
+  "version": "1.0.0",
+  "description": "NovaShop Web Application Security Testing & Penetration Lab",
+  "main": "src/public/index.php",
+  "scripts": {
+    "dev": "php -S 0.0.0.0:8001 -t src/public",
+    "db:reset": "php src/reset_db.php",
+    "docker:build": "docker build -t novashop-lab .",
+    "docker:run": "docker run -d -p 8001:80 --name novashop_lab novashop-lab"
+  },
+  "keywords": [
+    "security-lab",
+    "penetration-testing",
+    "vulnerable-app",
+    "php"
+  ],
+  "author": "",
+  "license": "ISC"
+}
